@@ -1,4 +1,4 @@
-# Validação de CPF e CNPJ
+# Validação de CPF
 
 Para validar CPF usando o Javascript pode-se utilizar o código abaixo como segue,
 
